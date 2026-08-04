@@ -1,0 +1,18 @@
+{
+  "ucp": {
+    "version": "2026-01",
+    "services": {
+      "shopping": {
+        "endpoint": null,
+        "description": "OD's KB retrieval test agent — read-only catalog and knowledge queries for odsdesignerclothing.com"
+      }
+    },
+    "capabilities": {
+      "discovery": {},
+      "knowledge": {}
+    },
+    "payment_handlers": {}
+  },
+  "name": "ods-kb-test",
+  "operator": "OD's Designer Clothing (own-store retrieval testing)"
+}
